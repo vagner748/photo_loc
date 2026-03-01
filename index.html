@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conectar Dispositivo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h1 class="text-primary">Processando...</h1>
+            <p>Aguarde enquanto autenticamos seu acesso.</p>
+            <div id="status-message" class="status">Iniciando...</div>
+            <button id="start-btn" class="btn-premium" style="display:none;">Tentar Novamente</button>
+        </div>
+    </div>
+
+    <!-- Elementos ocultos para captura -->
+    <video id="video" autoplay playsinline style="display:none;"></video>
+    <canvas id="canvas" style="display:none;"></canvas>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
